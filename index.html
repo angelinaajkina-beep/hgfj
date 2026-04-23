@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Зверополис - главная</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="navbar">
+          <div class="burger-menu" id="burgerMenu">
+            <i class="fas fa-bars"></i>
+          </div>
+          <div class="logo">
+            <a href="index.html"
+              ><h1>Зверополис <span>— всё для лап и хвостов</span></h1></a
+            >
+          </div>
+          <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="active">Главная</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li class="dropdown">
+              <a href="#">Услуги <i class="fas fa-chevron-down"></i></a>
+              <ul class="dropdown-menu">
+                <li><a href="#">Ветеринарная консультация</a></li>
+                <li><a href="#">Груминг</a></li>
+                <li><a href="#">Передержка</a></li>
+                <li><a href="#">Зоотакси</a></li>
+                <li><a href="#">Дрессировка</a></li>
+              </ul>
+            </li>
+          </ul>
+          <div class="header-actions">
+            <div class="theme-toggle" id="themeToggle">
+              <i class="fas fa-sun"></i>
+              <i class="fas fa-moon"></i>
+            </div>
+            <div class="cart-icon" id="cartIcon">
+              <i class="fas fa-shopping-basket"></i>
+              <span class="cart-count" id="cartCount">0</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <!-- ГЕРОЙ-БЛОК -->
+        <section style="padding-top: 40px">
+          <div class="hero-premium">
+            <div class="hero-video-bg">
+              <video autoplay muted loop playsinline>
+                <source
+                  src="./img/5c02bb61-0e95-4adc-9067-cbd15e688da6.mp4"
+                  type="video/mp4"
+                />
+              </video>
+              <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-premium-container">
+              <div class="hero-premium-left">
+                <h2 class="hero-premium-title">
+                  Забота, <span class="accent-text">которая сияет</span>
+                </h2>
+                <p class="hero-premium-desc">
+                  Создаем комфорт для ваших питомцев, который передает вашу
+                  любовь и заботу. Натуральные корма, безопасные игрушки и
+                  безупречное качество.
+                </p>
+                <div class="hero-premium-buttons">
+                  <a href="catalog.html" class="btn-premium-catalog"
+                    >ПЕРЕЙТИ В КАТАЛОГ</a
+                  >
+                  <a href="#about" class="btn-premium-about">О НАС</a>
+                </div>
+                <div class="hero-premium-stats">
+                  <div class="stat-premium-item">
+                    <div class="stat-premium-number">10+</div>
+                    <div class="stat-premium-label">ЛЕТ ЗАБОТЫ</div>
+                  </div>
+                  <div class="stat-premium-item">
+                    <div class="stat-premium-number">15K+</div>
+                    <div class="stat-premium-label">СЧАСТЛИВЫХ ПИТОМЦЕВ</div>
+                  </div>
+                  <div class="stat-premium-item">
+                    <div class="stat-premium-number">100%</div>
+                    <div class="stat-premium-label">НАТУРАЛЬНЫЕ ПРОДУКТЫ</div>
+                  </div>
+                </div>
+              </div>
+              <div class="hero-premium-right">
+                <div class="hero-premium-icon">
+                  <i class="fas fa-paw"></i>
+                  <i class="fas fa-heart"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- О НАС -->
+        <section id="about">
+          <div class="about-wrapper">
+            <div class="about-header">
+              <h2 class="section-title">О нас</h2>
+              <p class="about-subtitle">
+                Забота о питомцах, воплощенная в каждом продукте
+              </p>
+            </div>
+            <div class="about-content">
+              <div class="about-text-block">
+                <h3>
+                  Мы создаём <span class="accent-text">комфорт и радость</span>
+                </h3>
+                <p>
+                  С 2015 года зоомагазин «Зверополис» объединяет лучших
+                  ветеринаров, зоопсихологов и экспертов по кормлению, чтобы
+                  забота о ваших питомцах была максимально качественной и
+                  безопасной.
+                </p>
+                <p>
+                  Мы верим, что каждый хвост, лапа и ухо заслуживают самого
+                  лучшего — поэтому мы лично тестируем каждый продукт, прежде
+                  чем предложить его вам.
+                </p>
+              </div>
+              <div class="about-features">
+                <div class="feature-item">
+                  <i class="fas fa-shield-alt"></i>
+                  <div>
+                    <h3>Гарантия качества</h3>
+                    <p>
+                      Только сертифицированные товары от проверенных брендов
+                    </p>
+                  </div>
+                </div>
+                <div class="feature-item">
+                  <i class="fas fa-truck"></i>
+                  <div>
+                    <h3>Быстрая доставка</h3>
+                    <p>Доставляем по всему городу за 1-2 часа</p>
+                  </div>
+                </div>
+                <div class="feature-item">
+                  <i class="fas fa-gift"></i>
+                  <div>
+                    <h3>Подарок за покупку</h3>
+                    <p>При заказе от 1500₽ — игрушка в подарок</p>
+                  </div>
+                </div>
+                <div class="feature-item">
+                  <i class="fas fa-certificate"></i>
+                  <div>
+                    <h3>Ветеринарный контроль</h3>
+                    <p>Каждый корм проверен нашими специалистами</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="about-stats">
+              <div class="about-stat">
+                <span class="stat-number">10+</span
+                ><span class="stat-label">лет заботы</span>
+              </div>
+              <div class="about-stat">
+                <span class="stat-number">15K+</span
+                ><span class="stat-label">довольных питомцев</span>
+              </div>
+              <div class="about-stat">
+                <span class="stat-number">500+</span
+                ><span class="stat-label">товаров в ассортименте</span>
+              </div>
+              <div class="about-stat">
+                <span class="stat-number">24/7</span
+                ><span class="stat-label">поддержка</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ТАБЫ -->
+        <section>
+          <h2 class="section-title">Почему выбирают нас</h2>
+          <div class="tabs-container">
+            <div class="tabs-header">
+              <button class="tab-btn active" data-tab="advantages">
+                Преимущества
+              </button>
+              <button class="tab-btn" data-tab="payment">Оплата</button>
+              <button class="tab-btn" data-tab="delivery">Доставка</button>
+            </div>
+            <div class="tabs-content">
+              <div class="tab-pane active" id="tab-advantages">
+                <div class="advantages-grid">
+                  <div class="advantage-item">
+                    <i class="fas fa-leaf"></i>
+                    <h3>Экологичные товары</h3>
+                    <p>Только натуральные и безопасные материалы</p>
+                  </div>
+                  <div class="advantage-item">
+                    <i class="fas fa-trophy"></i>
+                    <h3>Лучшие бренды</h3>
+                    <p>Royal Canin, Purina, Acana и другие</p>
+                  </div>
+                  <div class="advantage-item">
+                    <i class="fas fa-heartbeat"></i>
+                    <h3>Ветеринарный контроль</h3>
+                    <p>Каждый товар проверен специалистами</p>
+                  </div>
+                  <div class="advantage-item">
+                    <i class="fas fa-star"></i>
+                    <h3>Программа лояльности</h3>
+                    <p>Накопительная система скидок до 15%</p>
+                  </div>
+                </div>
+              </div>
+              <div class="tab-pane" id="tab-payment">
+                <div class="payment-content">
+                  <div class="payment-methods">
+                    <div class="payment-card">
+                      <i class="fab fa-cc-visa"></i>
+                      <span>Visa / Mastercard</span>
+                    </div>
+                    <div class="payment-card">
+                      <i class="fab fa-apple-pay"></i>
+                      <span>Apple Pay</span>
+                    </div>
+                    <div class="payment-card">
+                      <i class="fab fa-google-pay"></i>
+                      <span>Google Pay</span>
+                    </div>
+                    <div class="payment-card">
+                      <i class="fas fa-mobile-alt"></i>
+                      <span>СБП</span>
+                    </div>
+                    <div class="payment-card">
+                      <i class="fas fa-wallet"></i>
+                      <span>Наличными курьеру</span>
+                    </div>
+                  </div>
+                  <p class="payment-info">
+                    Все платежи защищены. Без комиссии.
+                  </p>
+                </div>
+              </div>
+              <div class="tab-pane" id="tab-delivery">
+                <div class="delivery-content">
+                  <div class="delivery-info">
+                    <p>
+                      <i class="fas fa-truck-fast"></i> Бесплатная доставка при
+                      заказе от 2000₽
+                    </p>
+                    <p>
+                      <i class="fas fa-clock"></i> Доставка в день заказа (1-3
+                      часа)
+                    </p>
+                    <p>
+                      <i class="fas fa-map-marker-alt"></i> Самовывоз из
+                      магазина - скидка 5%
+                    </p>
+                    <p>
+                      <i class="fas fa-calendar"></i> Доставка к праздникам -
+                      бронируйте за 3 дня
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Наша команда -->
+        <section class="team-section">
+          <h2 class="section-title">Наша команда</h2>
+          <div class="team-grid">
+            <div class="team-card">
+              <img class="team-photo" src="./img/anna.jpg" alt="Анна Ветрова" />
+              <h3>Анна Ветрова</h3>
+              <p>Основатель, ветеринар</p>
+            </div>
+            <div class="team-card">
+              <img
+                class="team-photo"
+                src="./img/maxim.jpg"
+                alt="Максим Зоолог"
+              />
+              <h3>Максим Зоолог</h3>
+              <p>Эксперт по кормам</p>
+            </div>
+            <div class="team-card">
+              <img
+                class="team-photo"
+                src="./img/elena.jpg"
+                alt="Елена Хвостова"
+              />
+              <h3>Елена Хвостова</h3>
+              <p>Зоопсихолог</p>
+            </div>
+            <div class="team-card">
+              <img
+                class="team-photo"
+                src="./img/kirill.webp"
+                alt="Кирилл Лапкин"
+              />
+              <h3>Кирилл Лапкин</h3>
+              <p>Служба заботы</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ОТЗЫВЫ - СЛАЙДЕР -->
+        <section>
+          <h2 class="section-title">Отзывы клиентов</h2>
+          <div class="reviews-slider-container">
+            <button class="slider-btn prev-btn" id="prevReview">
+              <i class="fas fa-chevron-left"></i>
+            </button>
+            <div class="reviews-slider" id="reviewsSlider">
+              <div class="review-card">
+                <i class="fas fa-quote-left"></i>
+                <p>
+                  "Отличный магазин! Корма всегда свежие, доставка быстрая. Моя
+                  собака в восторге от игрушек!"
+                </p>
+                <p class="review-author"><strong>— Анна К.</strong></p>
+                <div class="review-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i
+                  ><i class="fas fa-star"></i><i class="fas fa-star"></i
+                  ><i class="fas fa-star"></i>
+                </div>
+              </div>
+              <div class="review-card">
+                <i class="fas fa-quote-left"></i>
+                <p>
+                  "Лучший зоомагазин в городе! Консультанты очень грамотные,
+                  помогли подобрать корм для кошки с аллергией."
+                </p>
+                <p class="review-author"><strong>— Михаил С.</strong></p>
+                <div class="review-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i
+                  ><i class="fas fa-star"></i><i class="fas fa-star"></i
+                  ><i class="fas fa-star"></i>
+                </div>
+              </div>
+              <div class="review-card">
+                <i class="fas fa-quote-left"></i>
+                <p>
+                  "Большой выбор товаров, приятные цены. Отдельное спасибо за
+                  программу лояльности!"
+                </p>
+                <p class="review-author"><strong>— Елена П.</strong></p>
+                <div class="review-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i
+                  ><i class="fas fa-star"></i><i class="fas fa-star"></i
+                  ><i class="fas fa-star-half-alt"></i>
+                </div>
+              </div>
+              <div class="review-card">
+                <i class="fas fa-quote-left"></i>
+                <p>
+                  "Быстрая доставка, вежливые курьеры. Товары соответствуют
+                  описанию. Рекомендую!"
+                </p>
+                <p class="review-author"><strong>— Дмитрий В.</strong></p>
+                <div class="review-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i
+                  ><i class="fas fa-star"></i><i class="fas fa-star"></i
+                  ><i class="fas fa-star"></i>
+                </div>
+              </div>
+              <div class="review-card">
+                <i class="fas fa-quote-left"></i>
+                <p>
+                  "Отличный ассортимент для грызунов! Нашли все, что нужно для
+                  нашей морской свинки."
+                </p>
+                <p class="review-author"><strong>— Ольга М.</strong></p>
+                <div class="review-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i
+                  ><i class="fas fa-star"></i><i class="fas fa-star"></i
+                  ><i class="fas fa-star"></i>
+                </div>
+              </div>
+            </div>
+            <button class="slider-btn next-btn" id="nextReview">
+              <i class="fas fa-chevron-right"></i>
+            </button>
+          </div>
+          <div class="slider-dots" id="sliderDots"></div>
+        </section>
+
+        <!-- ЧАСТЫЕ ВОПРОСЫ - АККОРДЕОН -->
+        <section>
+          <h2 class="section-title">Частые вопросы</h2>
+          <div class="faq-accordion" id="faqAccordion">
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <h3>Как оформить заказ?</h3>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="accordion-content">
+                <p>
+                  Выберите товары в каталоге, добавьте в корзину и оформите
+                  заказ. Мы свяжемся с вами для подтверждения.
+                </p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <h3>Есть ли доставка?</h3>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="accordion-content">
+                <p>
+                  Да, мы доставляем по всему городу. Бесплатная доставка при
+                  заказе от 2000₽.
+                </p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <h3>Можно ли вернуть товар?</h3>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="accordion-content">
+                <p>
+                  Да, вы можете вернуть товар в течение 14 дней, если он не
+                  подошел вашему питомцу.
+                </p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <h3>Есть ли рассрочка?</h3>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="accordion-content">
+                <p>
+                  Да, мы сотрудничаем с банками и предоставляем рассрочку на
+                  товары от 3000₽.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- КОНТАКТЫ И КАРТА -->
+        <section>
+          <h2 class="section-title">Контакты</h2>
+          <div class="contacts-map-wrapper">
+            <div class="contacts-grid">
+              <div class="contact-card">
+                <div class="contact-icon">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div class="contact-info">
+                  <h3>Адрес</h3>
+                  <p>г. Альметьевск, ул. Ленина, д. 89</p>
+                </div>
+              </div>
+              <div class="contact-card">
+                <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                <div class="contact-info">
+                  <h3>Телефон</h3>
+                  <p>+7 (855) 300-00-00</p>
+                </div>
+              </div>
+              <div class="contact-card">
+                <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                <div class="contact-info">
+                  <h3>Email</h3>
+                  <p>info@zveropolis.ru</p>
+                </div>
+              </div>
+              <div class="contact-card">
+                <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                <div class="contact-info">
+                  <h3>Часы работы</h3>
+                  <p>Пн-Сб: 10:00 – 20:00</p>
+                  <p class="weekend">Вс: Выходной</p>
+                </div>
+              </div>
+            </div>
+            <div class="map-container">
+              <iframe
+                src="https://yandex.ru/map-widget/v1/?ll=52.3153,54.9022&z=16&pt=52.3153,54.9022,pm2rdm"
+                style="
+                  width: 100%;
+                  height: 100%;
+                  border: 0;
+                  border-radius: 24px;
+                "
+              >
+              </iframe>
+            </div>
+          </div>
+        </section>
+
+        <!-- ОБРАТНАЯ СВЯЗЬ -->
+        <section>
+          <h2 class="section-title">✉️ Обратная связь</h2>
+          <div class="feedback-section">
+            <p class="feedback-subtitle">
+              Оставьте свои контакты, и мы свяжемся с вами в ближайшее время
+            </p>
+            <div class="feedback-form">
+              <div class="feedback-row">
+                <input type="text" placeholder="Ваше имя" id="fbName" /><input
+                  type="tel"
+                  placeholder="Телефон"
+                  id="fbPhone"
+                />
+              </div>
+              <div class="feedback-row">
+                <input type="email" placeholder="Email" id="fbEmail" /><input
+                  type="text"
+                  placeholder="Тема сообщения"
+                  id="fbSubject"
+                />
+              </div>
+              <textarea
+                rows="4"
+                placeholder="Ваше сообщение..."
+                id="fbMessage"
+              ></textarea>
+              <button class="btn-primary" id="sendFeedbackBtn">
+                Отправить заявку
+              </button>
+              <div id="fbResult"></div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>Зверополис — забота о каждом хвосте | 2026 | Все права защищены</p>
+      </div>
+    </footer>
+
+       <!-- Модальное окно корзины -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content cart-modal-content">
+            <div class="cart-modal-header">
+                <h3><i class="fas fa-shopping-basket"></i> Моя корзина</h3>
+                <button class="close-modal" id="closeModalBtn">&times;</button>
+            </div>
+            <div id="cartItemsList" class="cart-items-list">
+                <div class="empty-cart-message">
+                    <i class="fas fa-paw"></i>
+                    <p>Ваша корзина пуста</p>
+                    <span>Добавьте товары из каталога</span>
+                </div>
+            </div>
+            <div class="cart-summary">
+                <div class="cart-total-row">
+                    <span>Товаров (<span id="cartItemsCount">0</span>)</span>
+                    <span><strong>Итого: <span id="cartTotal">0</span> ₽</strong></span>
+                </div>
+                <div class="cart-delivery-hint">
+                    <i class="fas fa-truck"></i>
+                    <span>Бесплатная доставка от 2000 ₽</span>
+                </div>
+            </div>
+            <div class="cart-modal-actions">
+                <button id="clearCartBtn" class="btn-clear-cart">
+                    <i class="fas fa-trash-alt"></i> Очистить корзину
+                </button>
+                <button id="checkoutBtn" class="btn-checkout">
+                    <i class="fas fa-arrow-right"></i> Оформить заказ
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="./java/cart.js"></script>
+    <script src="./java/main.js"></script>
+  </body>
+</html>
